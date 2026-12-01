@@ -1,0 +1,33 @@
+node_modules/
+.next/
+out/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+
+# Secrets: never commit these, wherever they end up
+.env
+.env.*
+!.env.example
+client_secret*.json
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+scripts/.cache/
+
+# Local results database (accounts, sessions, results) and its backups
+.data/
+*.db
+*.db-wal
+*.db-shm
+
+# Agent scratch
+.superpowers/
+
+# Questions, answers and the calendar: a separate private repository, checked out here as data/.
+# The public code ships data-sample/ (demo questions) instead.
+/data/

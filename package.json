@@ -1,0 +1,41 @@
+{
+  "name": "comptrivia",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:py": "python -m unittest discover -s scripts",
+    "rarity": "python scripts/build_rarity.py",
+    "typecheck": "tsc --noEmit",
+    "schedule": "python scripts/build_schedule.py",
+    "db": "python scripts/db.py",
+    "backup": "python scripts/backup.py",
+    "questions:check": "python scripts/generate_questions.py --dry-run",
+    "questions": "python scripts/build_handwritten.py && python scripts/generate_questions.py && python scripts/build_schedule.py --year 2027 --no-repeats && npm test",
+    "handwritten": "python scripts/build_handwritten.py"
+  },
+  "dependencies": {
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
+  }
+}

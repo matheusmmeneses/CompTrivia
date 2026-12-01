@@ -1,0 +1,22 @@
+# Litestream: continuous backup of the game database to object storage (S3, Cloudflare R2,
+# Backblaze B2, ...). Every change is streamed within seconds, so a dead disk loses almost nothing.
+# Setup and restore steps: docs/DEPLOY.md, section "Backups".
+#
+# Environment variables (set them on the host, never commit them):
+#   COMPTRIVIA_DB                  absolute path of the database, e.g. /data/comptrivia.db
+#   LITESTREAM_REPLICA_URL         e.g. s3://my-bucket/comptrivia
+#   LITESTREAM_ACCESS_KEY_ID       storage access key
+#   LITESTREAM_SECRET_ACCESS_KEY   storage secret key
+#   LITESTREAM_ENDPOINT            only for S3-compatible storage that is not AWS (R2, B2...)
+#
+# Run the game under Litestream so both start and stop together:
+#   litestream replicate -config litestream.yml -exec "npm start"
+
+dbs:
+  - path: ${COMPTRIVIA_DB}
+    replicas:
+      - url: ${LITESTREAM_REPLICA_URL}
+        endpoint: ${LITESTREAM_ENDPOINT}
+        # Keep a restorable history of 30 days; a full snapshot every day.
+        retention: 720h
+        snapshot-interval: 24h

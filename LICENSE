@@ -1,0 +1,23 @@
+CompTrivia Source-Available License (view only)
+Copyright (c) 2026-2027 Matheus Mendonça. All rights reserved.
+
+The source code in this repository is published so that anyone can read and study it.
+That is the only permission granted:
+
+1. You MAY view, read and study the code, and run it on your own computer for that purpose.
+2. You MAY NOT modify it, copy it into other projects, redistribute it, publish forks or
+   derived works, host it as a service, or use it commercially, in whole or in part,
+   without prior written permission from the copyright holder.
+3. The game's questions, answers and edition calendar are not part of this repository and
+   are not licensed in any way. The demo questions in data-sample/ are covered by this
+   license like the rest of the code.
+
+This is not an open-source license. All rights not expressly granted above are reserved.
+The software is provided "as is", without warranty of any kind.
+
+Third-party material keeps its own license:
+- Data derived from Wikidata (https://www.wikidata.org) is available under CC0 1.0.
+- The Silkscreen and VT323 fonts are licensed under the SIL Open Font License 1.1.
+- npm dependencies are covered by their own licenses (see node_modules/*/LICENSE).
+
+For permission requests, use the in-game Suggestions tab or open an issue on GitHub.

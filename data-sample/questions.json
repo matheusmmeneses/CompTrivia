@@ -1,0 +1,1342 @@
+{
+ "schema_version": 1,
+ "generated_at": "demo",
+ "rarity_method": "author_rank_v1",
+ "questions": [
+  {
+   "id": "demo-planets",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a planet of the Solar System",
+    "pt-BR": "Cite um planeta do Sistema Solar",
+    "es": "Nombra un planeta del sistema solar"
+   },
+   "answers": [
+    {
+     "id": "earth",
+     "display": {
+      "en": "Earth",
+      "pt-BR": "Terra",
+      "es": "Tierra"
+     },
+     "aliases": [
+      "Earth",
+      "Terra",
+      "Tierra"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "mars",
+     "display": {
+      "en": "Mars",
+      "pt-BR": "Marte",
+      "es": "Marte"
+     },
+     "aliases": [
+      "Mars",
+      "Marte",
+      "Marte"
+     ],
+     "rarity": 0.208
+    },
+    {
+     "id": "jupiter",
+     "display": {
+      "en": "Jupiter",
+      "pt-BR": "Júpiter",
+      "es": "Júpiter"
+     },
+     "aliases": [
+      "Jupiter",
+      "Júpiter",
+      "Júpiter"
+     ],
+     "rarity": 0.351
+    },
+    {
+     "id": "saturn",
+     "display": {
+      "en": "Saturn",
+      "pt-BR": "Saturno",
+      "es": "Saturno"
+     },
+     "aliases": [
+      "Saturn",
+      "Saturno",
+      "Saturno"
+     ],
+     "rarity": 0.483
+    },
+    {
+     "id": "venus",
+     "display": {
+      "en": "Venus",
+      "pt-BR": "Vênus"
+     },
+     "aliases": [
+      "Venus",
+      "Vênus"
+     ],
+     "rarity": 0.608
+    },
+    {
+     "id": "mercury",
+     "display": {
+      "en": "Mercury",
+      "pt-BR": "Mercúrio",
+      "es": "Mercurio"
+     },
+     "aliases": [
+      "Mercury",
+      "Mercúrio",
+      "Mercurio"
+     ],
+     "rarity": 0.729
+    },
+    {
+     "id": "neptune",
+     "display": {
+      "en": "Neptune",
+      "pt-BR": "Netuno",
+      "es": "Neptuno"
+     },
+     "aliases": [
+      "Neptune",
+      "Netuno",
+      "Neptuno"
+     ],
+     "rarity": 0.846
+    },
+    {
+     "id": "uranus",
+     "display": {
+      "en": "Uranus",
+      "pt-BR": "Urano",
+      "es": "Urano"
+     },
+     "aliases": [
+      "Uranus",
+      "Urano",
+      "Urano"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-continents",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a continent",
+    "pt-BR": "Cite um continente",
+    "es": "Nombra un continente"
+   },
+   "answers": [
+    {
+     "id": "asia",
+     "display": {
+      "en": "Asia",
+      "pt-BR": "Ásia"
+     },
+     "aliases": [
+      "Asia",
+      "Ásia"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "africa",
+     "display": {
+      "en": "Africa",
+      "pt-BR": "África",
+      "es": "África"
+     },
+     "aliases": [
+      "Africa",
+      "África",
+      "África"
+     ],
+     "rarity": 0.233
+    },
+    {
+     "id": "europe",
+     "display": {
+      "en": "Europe",
+      "pt-BR": "Europa",
+      "es": "Europa"
+     },
+     "aliases": [
+      "Europe",
+      "Europa",
+      "Europa"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "south-america",
+     "display": {
+      "en": "South America",
+      "pt-BR": "América do Sul",
+      "es": "América del Sur"
+     },
+     "aliases": [
+      "South America",
+      "América do Sul",
+      "América del Sur"
+     ],
+     "rarity": 0.546
+    },
+    {
+     "id": "north-america",
+     "display": {
+      "en": "North America",
+      "pt-BR": "América do Norte",
+      "es": "América del Norte"
+     },
+     "aliases": [
+      "North America",
+      "América do Norte",
+      "América del Norte"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "oceania",
+     "display": {
+      "en": "Oceania"
+     },
+     "aliases": [
+      "Oceania"
+     ],
+     "rarity": 0.826
+    },
+    {
+     "id": "antarctica",
+     "display": {
+      "en": "Antarctica",
+      "pt-BR": "Antártida",
+      "es": "Antártida"
+     },
+     "aliases": [
+      "Antarctica",
+      "Antártica",
+      "Antártida",
+      "Antártida"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-rainbow",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a color of the rainbow",
+    "pt-BR": "Cite uma cor do arco-íris",
+    "es": "Nombra un color del arcoíris"
+   },
+   "answers": [
+    {
+     "id": "red",
+     "display": {
+      "en": "Red",
+      "pt-BR": "Vermelho",
+      "es": "Rojo"
+     },
+     "aliases": [
+      "Red",
+      "Vermelho",
+      "Rojo"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "blue",
+     "display": {
+      "en": "Blue",
+      "pt-BR": "Azul"
+     },
+     "aliases": [
+      "Blue",
+      "Azul"
+     ],
+     "rarity": 0.233
+    },
+    {
+     "id": "yellow",
+     "display": {
+      "en": "Yellow",
+      "pt-BR": "Amarelo",
+      "es": "Amarillo"
+     },
+     "aliases": [
+      "Yellow",
+      "Amarelo",
+      "Amarillo"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "green",
+     "display": {
+      "en": "Green",
+      "pt-BR": "Verde"
+     },
+     "aliases": [
+      "Green",
+      "Verde"
+     ],
+     "rarity": 0.546
+    },
+    {
+     "id": "orange",
+     "display": {
+      "en": "Orange",
+      "pt-BR": "Laranja",
+      "es": "Naranja"
+     },
+     "aliases": [
+      "Orange",
+      "Laranja",
+      "Naranja"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "violet",
+     "display": {
+      "en": "Violet",
+      "pt-BR": "Violeta"
+     },
+     "aliases": [
+      "Violet",
+      "Purple",
+      "Violeta"
+     ],
+     "rarity": 0.826
+    },
+    {
+     "id": "indigo",
+     "display": {
+      "en": "Indigo",
+      "pt-BR": "Anil",
+      "es": "Añil"
+     },
+     "aliases": [
+      "Indigo",
+      "Índigo",
+      "Anil",
+      "Añil"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-noble-gases",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a noble gas",
+    "pt-BR": "Cite um gás nobre",
+    "es": "Nombra un gas noble"
+   },
+   "answers": [
+    {
+     "id": "helium",
+     "display": {
+      "en": "Helium",
+      "pt-BR": "Hélio",
+      "es": "Helio"
+     },
+     "aliases": [
+      "Helium",
+      "Hélio",
+      "Helio"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "neon",
+     "display": {
+      "en": "Neon",
+      "pt-BR": "Neônio",
+      "es": "Neón"
+     },
+     "aliases": [
+      "Neon",
+      "Neônio",
+      "Neón"
+     ],
+     "rarity": 0.233
+    },
+    {
+     "id": "argon",
+     "display": {
+      "en": "Argon",
+      "pt-BR": "Argônio",
+      "es": "Argón"
+     },
+     "aliases": [
+      "Argon",
+      "Argônio",
+      "Argón"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "krypton",
+     "display": {
+      "en": "Krypton",
+      "pt-BR": "Criptônio",
+      "es": "Kriptón"
+     },
+     "aliases": [
+      "Krypton",
+      "Criptônio",
+      "Kriptón"
+     ],
+     "rarity": 0.546
+    },
+    {
+     "id": "xenon",
+     "display": {
+      "en": "Xenon",
+      "pt-BR": "Xenônio",
+      "es": "Xenón"
+     },
+     "aliases": [
+      "Xenon",
+      "Xenônio",
+      "Xenón"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "radon",
+     "display": {
+      "en": "Radon",
+      "pt-BR": "Radônio",
+      "es": "Radón"
+     },
+     "aliases": [
+      "Radon",
+      "Radônio",
+      "Radón"
+     ],
+     "rarity": 0.826
+    },
+    {
+     "id": "oganesson",
+     "display": {
+      "en": "Oganesson",
+      "pt-BR": "Oganessônio",
+      "es": "Oganesón"
+     },
+     "aliases": [
+      "Oganesson",
+      "Oganessônio",
+      "Oganesón"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-months",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a month of the year",
+    "pt-BR": "Cite um mês do ano",
+    "es": "Nombra un mes del año"
+   },
+   "answers": [
+    {
+     "id": "december",
+     "display": {
+      "en": "December",
+      "pt-BR": "Dezembro",
+      "es": "Diciembre"
+     },
+     "aliases": [
+      "December",
+      "Dezembro",
+      "Diciembre"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "january",
+     "display": {
+      "en": "January",
+      "pt-BR": "Janeiro",
+      "es": "Enero"
+     },
+     "aliases": [
+      "January",
+      "Janeiro",
+      "Enero"
+     ],
+     "rarity": 0.151
+    },
+    {
+     "id": "july",
+     "display": {
+      "en": "July",
+      "pt-BR": "Julho",
+      "es": "Julio"
+     },
+     "aliases": [
+      "July",
+      "Julho",
+      "Julio"
+     ],
+     "rarity": 0.248
+    },
+    {
+     "id": "may",
+     "display": {
+      "en": "May",
+      "pt-BR": "Maio",
+      "es": "Mayo"
+     },
+     "aliases": [
+      "May",
+      "Maio",
+      "Mayo"
+     ],
+     "rarity": 0.338
+    },
+    {
+     "id": "october",
+     "display": {
+      "en": "October",
+      "pt-BR": "Outubro",
+      "es": "Octubre"
+     },
+     "aliases": [
+      "October",
+      "Outubro",
+      "Octubre"
+     ],
+     "rarity": 0.424
+    },
+    {
+     "id": "march",
+     "display": {
+      "en": "March",
+      "pt-BR": "Março",
+      "es": "Marzo"
+     },
+     "aliases": [
+      "March",
+      "Março",
+      "Marzo"
+     ],
+     "rarity": 0.506
+    },
+    {
+     "id": "april",
+     "display": {
+      "en": "April",
+      "pt-BR": "Abril"
+     },
+     "aliases": [
+      "April",
+      "Abril"
+     ],
+     "rarity": 0.586
+    },
+    {
+     "id": "june",
+     "display": {
+      "en": "June",
+      "pt-BR": "Junho",
+      "es": "Junio"
+     },
+     "aliases": [
+      "June",
+      "Junho",
+      "Junio"
+     ],
+     "rarity": 0.663
+    },
+    {
+     "id": "august",
+     "display": {
+      "en": "August",
+      "pt-BR": "Agosto"
+     },
+     "aliases": [
+      "August",
+      "Agosto"
+     ],
+     "rarity": 0.739
+    },
+    {
+     "id": "september",
+     "display": {
+      "en": "September",
+      "pt-BR": "Setembro",
+      "es": "Septiembre"
+     },
+     "aliases": [
+      "September",
+      "Setembro",
+      "Septiembre"
+     ],
+     "rarity": 0.814
+    },
+    {
+     "id": "november",
+     "display": {
+      "en": "November",
+      "pt-BR": "Novembro",
+      "es": "Noviembre"
+     },
+     "aliases": [
+      "November",
+      "Novembro",
+      "Noviembre"
+     ],
+     "rarity": 0.888
+    },
+    {
+     "id": "february",
+     "display": {
+      "en": "February",
+      "pt-BR": "Fevereiro",
+      "es": "Febrero"
+     },
+     "aliases": [
+      "February",
+      "Fevereiro",
+      "Febrero"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-weekdays",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a day of the week",
+    "pt-BR": "Cite um dia da semana",
+    "es": "Nombra un día de la semana"
+   },
+   "answers": [
+    {
+     "id": "monday",
+     "display": {
+      "en": "Monday",
+      "pt-BR": "Segunda-feira",
+      "es": "Lunes"
+     },
+     "aliases": [
+      "Monday",
+      "Segunda",
+      "Segunda-feira",
+      "Lunes"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "friday",
+     "display": {
+      "en": "Friday",
+      "pt-BR": "Sexta-feira",
+      "es": "Viernes"
+     },
+     "aliases": [
+      "Friday",
+      "Sexta",
+      "Sexta-feira",
+      "Viernes"
+     ],
+     "rarity": 0.233
+    },
+    {
+     "id": "sunday",
+     "display": {
+      "en": "Sunday",
+      "pt-BR": "Domingo"
+     },
+     "aliases": [
+      "Sunday",
+      "Domingo"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "saturday",
+     "display": {
+      "en": "Saturday",
+      "pt-BR": "Sábado"
+     },
+     "aliases": [
+      "Saturday",
+      "Sábado"
+     ],
+     "rarity": 0.546
+    },
+    {
+     "id": "tuesday",
+     "display": {
+      "en": "Tuesday",
+      "pt-BR": "Terça-feira",
+      "es": "Martes"
+     },
+     "aliases": [
+      "Tuesday",
+      "Terça",
+      "Terça-feira",
+      "Martes"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "thursday",
+     "display": {
+      "en": "Thursday",
+      "pt-BR": "Quinta-feira",
+      "es": "Jueves"
+     },
+     "aliases": [
+      "Thursday",
+      "Quinta",
+      "Quinta-feira",
+      "Jueves"
+     ],
+     "rarity": 0.826
+    },
+    {
+     "id": "wednesday",
+     "display": {
+      "en": "Wednesday",
+      "pt-BR": "Quarta-feira",
+      "es": "Miércoles"
+     },
+     "aliases": [
+      "Wednesday",
+      "Quarta",
+      "Quarta-feira",
+      "Miércoles"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-greek-letters",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a letter of the Greek alphabet",
+    "pt-BR": "Cite uma letra do alfabeto grego",
+    "es": "Nombra una letra del alfabeto griego"
+   },
+   "answers": [
+    {
+     "id": "alpha",
+     "display": {
+      "en": "Alpha",
+      "pt-BR": "Alfa"
+     },
+     "aliases": [
+      "Alpha",
+      "Alfa"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "beta",
+     "display": {
+      "en": "Beta"
+     },
+     "aliases": [
+      "Beta"
+     ],
+     "rarity": 0.143
+    },
+    {
+     "id": "pi",
+     "display": {
+      "en": "Pi"
+     },
+     "aliases": [
+      "Pi"
+     ],
+     "rarity": 0.233
+    },
+    {
+     "id": "omega",
+     "display": {
+      "en": "Omega",
+      "pt-BR": "Ômega"
+     },
+     "aliases": [
+      "Omega",
+      "Ômega"
+     ],
+     "rarity": 0.316
+    },
+    {
+     "id": "delta",
+     "display": {
+      "en": "Delta"
+     },
+     "aliases": [
+      "Delta"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "sigma",
+     "display": {
+      "en": "Sigma"
+     },
+     "aliases": [
+      "Sigma"
+     ],
+     "rarity": 0.472
+    },
+    {
+     "id": "gamma",
+     "display": {
+      "en": "Gamma",
+      "pt-BR": "Gama"
+     },
+     "aliases": [
+      "Gamma",
+      "Gama"
+     ],
+     "rarity": 0.546
+    },
+    {
+     "id": "lambda",
+     "display": {
+      "en": "Lambda"
+     },
+     "aliases": [
+      "Lambda"
+     ],
+     "rarity": 0.618
+    },
+    {
+     "id": "theta",
+     "display": {
+      "en": "Theta",
+      "pt-BR": "Teta"
+     },
+     "aliases": [
+      "Theta",
+      "Teta"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "epsilon",
+     "display": {
+      "en": "Epsilon",
+      "pt-BR": "Épsilon",
+      "es": "Épsilon"
+     },
+     "aliases": [
+      "Epsilon",
+      "Épsilon",
+      "Épsilon"
+     ],
+     "rarity": 0.758
+    },
+    {
+     "id": "zeta",
+     "display": {
+      "en": "Zeta"
+     },
+     "aliases": [
+      "Zeta"
+     ],
+     "rarity": 0.826
+    },
+    {
+     "id": "kappa",
+     "display": {
+      "en": "Kappa",
+      "pt-BR": "Capa"
+     },
+     "aliases": [
+      "Kappa",
+      "Capa"
+     ],
+     "rarity": 0.894
+    },
+    {
+     "id": "upsilon",
+     "display": {
+      "en": "Upsilon",
+      "pt-BR": "Ípsilon",
+      "es": "Ípsilon"
+     },
+     "aliases": [
+      "Upsilon",
+      "Ípsilon",
+      "Ípsilon"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-fruits",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a fruit",
+    "pt-BR": "Cite uma fruta",
+    "es": "Nombra una fruta"
+   },
+   "answers": [
+    {
+     "id": "apple",
+     "display": {
+      "en": "Apple",
+      "pt-BR": "Maçã",
+      "es": "Manzana"
+     },
+     "aliases": [
+      "Apple",
+      "Maçã",
+      "Manzana"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "banana",
+     "display": {
+      "en": "Banana"
+     },
+     "aliases": [
+      "Banana"
+     ],
+     "rarity": 0.174
+    },
+    {
+     "id": "orange",
+     "display": {
+      "en": "Orange",
+      "pt-BR": "Laranja",
+      "es": "Naranja"
+     },
+     "aliases": [
+      "Orange",
+      "Laranja",
+      "Naranja"
+     ],
+     "rarity": 0.289
+    },
+    {
+     "id": "strawberry",
+     "display": {
+      "en": "Strawberry",
+      "pt-BR": "Morango",
+      "es": "Fresa"
+     },
+     "aliases": [
+      "Strawberry",
+      "Morango",
+      "Fresa"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "grape",
+     "display": {
+      "en": "Grape",
+      "pt-BR": "Uva"
+     },
+     "aliases": [
+      "Grape",
+      "Uva"
+     ],
+     "rarity": 0.497
+    },
+    {
+     "id": "pineapple",
+     "display": {
+      "en": "Pineapple",
+      "pt-BR": "Abacaxi",
+      "es": "Piña"
+     },
+     "aliases": [
+      "Pineapple",
+      "Abacaxi",
+      "Piña"
+     ],
+     "rarity": 0.594
+    },
+    {
+     "id": "mango",
+     "display": {
+      "en": "Mango",
+      "pt-BR": "Manga"
+     },
+     "aliases": [
+      "Mango",
+      "Manga"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "kiwi",
+     "display": {
+      "en": "Kiwi"
+     },
+     "aliases": [
+      "Kiwi"
+     ],
+     "rarity": 0.781
+    },
+    {
+     "id": "lychee",
+     "display": {
+      "en": "Lychee",
+      "pt-BR": "Lichia",
+      "es": "Lichi"
+     },
+     "aliases": [
+      "Lychee",
+      "Lichia",
+      "Lichi"
+     ],
+     "rarity": 0.871
+    },
+    {
+     "id": "durian",
+     "display": {
+      "en": "Durian",
+      "pt-BR": "Durião",
+      "es": "Durián"
+     },
+     "aliases": [
+      "Durian",
+      "Durião",
+      "Durián"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-shapes",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a geometric shape",
+    "pt-BR": "Cite uma forma geométrica",
+    "es": "Nombra una figura geométrica"
+   },
+   "answers": [
+    {
+     "id": "circle",
+     "display": {
+      "en": "Circle",
+      "pt-BR": "Círculo",
+      "es": "Círculo"
+     },
+     "aliases": [
+      "Circle",
+      "Círculo",
+      "Círculo"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "square",
+     "display": {
+      "en": "Square",
+      "pt-BR": "Quadrado",
+      "es": "Cuadrado"
+     },
+     "aliases": [
+      "Square",
+      "Quadrado",
+      "Cuadrado"
+     ],
+     "rarity": 0.174
+    },
+    {
+     "id": "triangle",
+     "display": {
+      "en": "Triangle",
+      "pt-BR": "Triângulo",
+      "es": "Triángulo"
+     },
+     "aliases": [
+      "Triangle",
+      "Triângulo",
+      "Triángulo"
+     ],
+     "rarity": 0.289
+    },
+    {
+     "id": "rectangle",
+     "display": {
+      "en": "Rectangle",
+      "pt-BR": "Retângulo",
+      "es": "Rectángulo"
+     },
+     "aliases": [
+      "Rectangle",
+      "Retângulo",
+      "Rectángulo"
+     ],
+     "rarity": 0.396
+    },
+    {
+     "id": "pentagon",
+     "display": {
+      "en": "Pentagon",
+      "pt-BR": "Pentágono",
+      "es": "Pentágono"
+     },
+     "aliases": [
+      "Pentagon",
+      "Pentágono",
+      "Pentágono"
+     ],
+     "rarity": 0.497
+    },
+    {
+     "id": "hexagon",
+     "display": {
+      "en": "Hexagon",
+      "pt-BR": "Hexágono",
+      "es": "Hexágono"
+     },
+     "aliases": [
+      "Hexagon",
+      "Hexágono",
+      "Hexágono"
+     ],
+     "rarity": 0.594
+    },
+    {
+     "id": "rhombus",
+     "display": {
+      "en": "Rhombus",
+      "pt-BR": "Losango",
+      "es": "Rombo"
+     },
+     "aliases": [
+      "Rhombus",
+      "Losango",
+      "Rombo"
+     ],
+     "rarity": 0.689
+    },
+    {
+     "id": "trapezoid",
+     "display": {
+      "en": "Trapezoid",
+      "pt-BR": "Trapézio",
+      "es": "Trapecio"
+     },
+     "aliases": [
+      "Trapezoid",
+      "Trapézio",
+      "Trapecio"
+     ],
+     "rarity": 0.781
+    },
+    {
+     "id": "octagon",
+     "display": {
+      "en": "Octagon",
+      "pt-BR": "Octógono",
+      "es": "Octágono"
+     },
+     "aliases": [
+      "Octagon",
+      "Octógono",
+      "Octágono"
+     ],
+     "rarity": 0.871
+    },
+    {
+     "id": "ellipse",
+     "display": {
+      "en": "Ellipse",
+      "pt-BR": "Elipse",
+      "es": "Elipse"
+     },
+     "aliases": [
+      "Ellipse",
+      "Elipse",
+      "Elipse"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  },
+  {
+   "id": "demo-instruments",
+   "category": "demo",
+   "prompt": {
+    "en": "Name a musical instrument",
+    "pt-BR": "Cite um instrumento musical",
+    "es": "Nombra un instrumento musical"
+   },
+   "answers": [
+    {
+     "id": "guitar",
+     "display": {
+      "en": "Guitar",
+      "pt-BR": "Violão",
+      "es": "Guitarra"
+     },
+     "aliases": [
+      "Guitar",
+      "Violão",
+      "Guitarra"
+     ],
+     "rarity": 0.03
+    },
+    {
+     "id": "piano",
+     "display": {
+      "en": "Piano"
+     },
+     "aliases": [
+      "Piano"
+     ],
+     "rarity": 0.161
+    },
+    {
+     "id": "drums",
+     "display": {
+      "en": "Drums",
+      "pt-BR": "Bateria",
+      "es": "Batería"
+     },
+     "aliases": [
+      "Drums",
+      "Bateria",
+      "Batería"
+     ],
+     "rarity": 0.267
+    },
+    {
+     "id": "violin",
+     "display": {
+      "en": "Violin",
+      "pt-BR": "Violino",
+      "es": "Violín"
+     },
+     "aliases": [
+      "Violin",
+      "Violino",
+      "Violín"
+     ],
+     "rarity": 0.364
+    },
+    {
+     "id": "flute",
+     "display": {
+      "en": "Flute",
+      "pt-BR": "Flauta"
+     },
+     "aliases": [
+      "Flute",
+      "Flauta"
+     ],
+     "rarity": 0.457
+    },
+    {
+     "id": "trumpet",
+     "display": {
+      "en": "Trumpet",
+      "pt-BR": "Trompete",
+      "es": "Trompeta"
+     },
+     "aliases": [
+      "Trumpet",
+      "Trompete",
+      "Trompeta"
+     ],
+     "rarity": 0.546
+    },
+    {
+     "id": "saxophone",
+     "display": {
+      "en": "Saxophone",
+      "pt-BR": "Saxofone",
+      "es": "Saxofón"
+     },
+     "aliases": [
+      "Saxophone",
+      "Sax",
+      "Saxofone",
+      "Saxofón"
+     ],
+     "rarity": 0.632
+    },
+    {
+     "id": "cello",
+     "display": {
+      "en": "Cello",
+      "pt-BR": "Violoncelo",
+      "es": "Violonchelo"
+     },
+     "aliases": [
+      "Cello",
+      "Violoncelo",
+      "Violonchelo"
+     ],
+     "rarity": 0.717
+    },
+    {
+     "id": "harp",
+     "display": {
+      "en": "Harp",
+      "pt-BR": "Harpa",
+      "es": "Arpa"
+     },
+     "aliases": [
+      "Harp",
+      "Harpa",
+      "Arpa"
+     ],
+     "rarity": 0.799
+    },
+    {
+     "id": "theremin",
+     "display": {
+      "en": "Theremin"
+     },
+     "aliases": [
+      "Theremin"
+     ],
+     "rarity": 0.88
+    },
+    {
+     "id": "didgeridoo",
+     "display": {
+      "en": "Didgeridoo"
+     },
+     "aliases": [
+      "Didgeridoo"
+     ],
+     "rarity": 0.96
+    }
+   ],
+   "reject": []
+  }
+ ]
+}
