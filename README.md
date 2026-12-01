@@ -48,13 +48,14 @@ into the machine:
 
 | | Tier | Points per answer | What it means |
 |:-:|---|:-:|---|
+| ⬛ | **Page fault** | 0 | Time ran out |
 | 🟫 | **Magnetic Tape** | 1 – 24 | The answer everyone thought of first |
 | 🟧 | **SSD** | 25 – 39 | Solid, a bit off the beaten path |
 | 🟨 | **RAM** | 40 – 54 | Main memory: now we're talking |
 | 🟩 | **L2 Cache** | 55 – 69 | Close to the core |
 | 🟦 | **L1 Cache** | 70 – 84 | Very few players get here |
 | 🟪 | **Register** | 85 – 100 | Inside the CPU. Absurdly rare |
-| ⬛ | **Page fault** | 0 | Time ran out |
+
 
 ```
 Name a programming language influenced by Simula
