@@ -14,7 +14,7 @@
 
 ### The daily computer-science trivia where the **rarest** answer wins.
 
-Anyone can say *Python*. Can you say *Smalltalk*?
+There are only 10 types of people in the world: those who understand binary and those who don’t.
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
